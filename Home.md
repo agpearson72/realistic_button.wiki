@@ -50,7 +50,7 @@ Use this for lights, switches, sensors, media, etc. It automatically:
 
 * Can color-match light groups (via entity_id members).
 
-* Supports Twinkly effects (multi-color radial blend) with a palette map.
+* Supports Twinkly Light effects (multi-color radial blend) with a palette map.
 
 * Optional state dot, badge, gloss, and full-card glow.
 
@@ -71,7 +71,6 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/AGPEAR~1/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/AGPEAR~1/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -152,7 +151,7 @@ td
 	border:.5pt solid windowtext;
 	white-space:normal;}
 -->
-</style>
+
 </head>
 
 <body link="#467886" vlink="#96607D">
