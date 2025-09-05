@@ -40,3 +40,25 @@ A set of polished button-card templates for lights, media, climate, fireplaces, 
 * custom_fields.under_glow – faint color wash beneath content
 
 * custom_fields.indicator – small red/green dot (optional)
+
+
+## Base Template — realistic_button
+
+Use this for lights, switches, sensors, media, etc. It automatically:
+
+* Shows a bottom-anchored glow that matches the light’s color (rgb_color, hs_color, or temperature → hue).
+
+* Can color-match light groups (via entity_id members).
+
+* Supports Twinkly effects (multi-color radial blend) with a palette map.
+
+* Optional state dot, badge, gloss, and full-card glow.
+
+### Minimal Example
+
+- type: custom:button-card
+  template: realistic_button
+  entity: light.kitchen
+  name: Kitchen
+  variables:
+    show_state_dot: true
