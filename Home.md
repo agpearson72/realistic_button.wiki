@@ -27,3 +27,16 @@ A set of polished button-card templates for lights, media, climate, fireplaces, 
 ## Common Design & Anatomy
 
 ### Grid layout (default):
+* i: icon, badge: tiny status pill
+
+* n: name, s: state, l: label
+
+### Special layers (absolute, full-card):
+
+* custom_fields.gloss – subtle glass highlight
+
+* custom_fields.glow – dynamic glow (radial or full)
+
+* custom_fields.under_glow – faint color wash beneath content
+
+* custom_fields.indicator – small red/green dot (optional)
