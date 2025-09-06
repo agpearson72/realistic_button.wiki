@@ -12,6 +12,8 @@ A set of polished button-card templates for lights, media, climate, fireplaces, 
 
 > * realistic_button_fan
 
+<img width="1048" height="730" alt="image" src="https://github.com/user-attachments/assets/0193e88d-161a-4299-9d84-21bf4e5b1218" />
+
 
 ## Installation
 
